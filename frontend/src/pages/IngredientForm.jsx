@@ -18,7 +18,11 @@ export default function IngredientForm() {
       headers: { "Content-Type": "application/json" },
       body: JSON.stringify({ ingredients: list })
     });
-
+	if (list.length === 0) {
+	    setKnown([]);
+	    setUnknown(["Please enter at least one ingredient"]);
+	    return;
+	  }
     const data = await res.json();
     setKnown(data.known);
     setUnknown(data.unknown);
