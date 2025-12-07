@@ -1,0 +1,21 @@
+<!DOCTYPE html>
+<html>
+  <body>
+    <h1>Native Select Test</h1>
+    <select id="test">
+      <option value="">Choose...</option>
+      <option value="France">France</option>
+      <option value="Spain">Spain</option>
+    </select>
+
+    <script>
+      document.getElementById("test").addEventListener("change", (e) => {
+        console.log("Native change event fired:", e.target.value);
+      });
+
+      document.getElementById("test").addEventListener("input", (e) => {
+        console.log("Native input event fired:", e.target.value);
+      });
+    </script>
+  </body>
+</html>

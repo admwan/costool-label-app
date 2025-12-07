@@ -1,0 +1,27 @@
+import { useProduct } from "../context/ProductContext.jsx";
+import { useNavigate } from "react-router-dom";
+
+export default function CountrySelect() {
+  const { setCountry } = useProduct();
+  const nav = useNavigate();
+
+  const handleSelect = (event) => {
+    setCountry(event.target.value);
+    nav("/ingredients");
+  };
+
+  return (
+    <div style={{ padding: 40 }}>
+      <h2>Select Country</h2>
+
+      <select onChange={handleSelect} defaultValue="">
+        <option value="">Choose...</option>
+        <option value="France">France</option>
+        <option value="Spain">Spain</option>
+        <option value="Germany">Germany</option>
+        <option value="Italy">Italy</option>
+        <option value="EU">Other EU Country</option>
+      </select>
+    </div>
+  );
+}

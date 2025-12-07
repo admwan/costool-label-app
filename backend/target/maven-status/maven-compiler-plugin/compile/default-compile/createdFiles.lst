@@ -1,0 +1,12 @@
+net/spikesync/coslabel/config/CorsConfig$1.class
+net/spikesync/coslabel/service/IngredientService.class
+net/spikesync/coslabel/model/IngredientCheckResult.class
+net/spikesync/coslabel/CoslabelApplication.class
+net/spikesync/coslabel/model/IngredientCheckRequest.class
+net/spikesync/coslabel/service/LabelService.class
+net/spikesync/coslabel/controller/IngredientController.class
+net/spikesync/coslabel/controller/ClaimsController.class
+net/spikesync/coslabel/controller/LabelController.class
+net/spikesync/coslabel/service/ClaimsService.class
+net/spikesync/coslabel/model/ProductSummary.class
+net/spikesync/coslabel/config/CorsConfig.class

@@ -1,0 +1,11 @@
+/mnt/e/Workspaces/costool-label-app/backend/src/main/java/net/spikesync/coslabel/model/IngredientCheckRequest.java
+/mnt/e/Workspaces/costool-label-app/backend/src/main/java/net/spikesync/coslabel/service/IngredientService.java
+/mnt/e/Workspaces/costool-label-app/backend/src/main/java/net/spikesync/config/CorsConfig.java
+/mnt/e/Workspaces/costool-label-app/backend/src/main/java/net/spikesync/coslabel/controller/IngredientController.java
+/mnt/e/Workspaces/costool-label-app/backend/src/main/java/net/spikesync/coslabel/model/ProductSummary.java
+/mnt/e/Workspaces/costool-label-app/backend/src/main/java/net/spikesync/coslabel/controller/ClaimsController.java
+/mnt/e/Workspaces/costool-label-app/backend/src/main/java/net/spikesync/coslabel/controller/LabelController.java
+/mnt/e/Workspaces/costool-label-app/backend/src/main/java/net/spikesync/coslabel/service/ClaimsService.java
+/mnt/e/Workspaces/costool-label-app/backend/src/main/java/net/spikesync/coslabel/service/LabelService.java
+/mnt/e/Workspaces/costool-label-app/backend/src/main/java/net/spikesync/coslabel/CoslabelApplication.java
+/mnt/e/Workspaces/costool-label-app/backend/src/main/java/net/spikesync/coslabel/model/IngredientCheckResult.java
