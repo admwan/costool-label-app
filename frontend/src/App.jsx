@@ -1,4 +1,4 @@
-import { HashRouter, Routes, Route } from "react-router-dom";
+import { BrowserRouter, Routes, Route } from "react-router-dom";
 
 import Welcome from "./pages/Welcome.jsx";
 import CountrySelect from "./pages/CountrySelect.jsx";
@@ -10,7 +10,7 @@ import Summary from "./pages/Summary.jsx";
 
 export default function App() {
   return (
-    <HashRouter>
+    <BrowserRouter>
       <Routes>
         <Route path="/" element={<Welcome />} />
         <Route path="/country" element={<CountrySelect />} />
@@ -20,6 +20,6 @@ export default function App() {
         <Route path="/price" element={<PriceForm />} />
         <Route path="/summary" element={<Summary />} />
       </Routes>
-    </HashRouter>
+    </BrowserRouter>
   );
 }
